@@ -628,8 +628,8 @@ sentinel/
 
 | Package | Pinned version | Purpose |
 |---|---|---|
-| `opentelemetry-sdk` | >=1.24.0 | OTel data model objects and OTLP exporters |
-| `opentelemetry-exporter-otlp` | >=1.24.0 | OTLP HTTP and gRPC transport |
+| `opentelemetry-sdk` | >=1.24.0,<1.46 | OTel data model objects and OTLP exporters |
+| `opentelemetry-exporter-otlp` | >=1.24.0,<1.46 | OTLP HTTP and gRPC transport |
 | `clickhouse-connect` | >=0.7.0 | Direct ClickHouse HTTP insert |
 | `pydantic` | >=2.7.0 | Contract YAML validation |
 | `typer` | >=0.12.0 | CLI definition |
